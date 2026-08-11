@@ -3,8 +3,8 @@
 FoodWarrior is a localized web application designed to streamline food ordering and delivery. Users can browse menus, manage a dynamic shopping cart, authenticate securely with account recovery, and check out seamlessly using the Paystack payment gateway.
 
 ## 🔗 Project Links
-- **Live Demo Link:** [Insert your Vercel/Netlify URL here]
-- **Backend API Link:** [Insert your Render Web Service URL here]
+- **Live Demo Link (GithubI):** https://smoothlayout.github.io/Food_Warrior_Frontend/
+- **Backend API Link:** https://dashboard.render.com/d/dpg-d9qn54lbedkc73e4rt5g-a
 - **Demo Video:** [Insert your YouTube/Loom video link here]
 
 ## 🛠️ Features Built
