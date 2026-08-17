@@ -5,7 +5,7 @@ FoodWarrior is a localized web application designed to streamline food ordering 
 ## 🔗 Project Links
 - **Live Demo Link (GithubI):** https://smoothlayout.github.io/Food_Warrior_Frontend/ 
 - **Backend API Link:** https://dashboard.render.com/d/dpg-d9qn54lbedkc73e4rt5g-a
-- **Demo Video:** [Insert your YouTube/Loom video link here]
+- **Demo Video:** https://www.loom.com/share/50399b3ecf004dd1b8dd3c606131f063
 
 ## 🛠️ Features Built
 - **Robust Auth Loop:** User registration, password hashing (bcryptjs), secure JWT sessions, login, and security-question profile recovery.
